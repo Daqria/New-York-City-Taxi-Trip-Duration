@@ -5,6 +5,7 @@
 Predicting the duration of a taxi trip in New York City from pickup/dropoff data ([Kaggle competition](https://www.kaggle.com/c/nyc-taxi-trip-duration)).
 
 **Result:** Gradient Boosting — **RMSLE 0.39** on validation, median absolute error **1.8 min**.
+
 **Stack:** Python · pandas · scikit-learn · seaborn · plotly
 
 ![Median trip duration by hour and day of week](heatmap_pickup_hours.png)
